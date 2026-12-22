@@ -8,8 +8,9 @@ Designed and built for universal compatibility across **Android 7.0 – 17** (`m
 
 ## Download APK
 
-Grab the signed release APK from the [**Releases**](../../releases/latest) page:
-- **File:** `LiquidGlassLauncher.apk` (`7.3 MB`)
+Tap below to download the signed release APK directly on your Android phone:
+- **Direct Download:** [LiquidGlassLauncher.apk](https://github.com/nischaymagre28-commits/LiquidGlassLauncher/raw/main/apk/LiquidGlassLauncher.apk) (`7.3 MB`)
+- **Release Notes:** [v1.0.0](https://github.com/nischaymagre28-commits/LiquidGlassLauncher/releases/tag/v1.0.0)
 - **Package:** `com.liquidglass.launcher` (`v1.0.0`)
 - **Signing:** APK Signature Scheme v2 + v3 (non-debuggable release build)
 - **Compatibility:** Android 7.0+ (`minSdk 24`, `targetSdk 35`), zero native `.so` libraries (16KB page-size safe across ARM64, ARM32, x86_64)
