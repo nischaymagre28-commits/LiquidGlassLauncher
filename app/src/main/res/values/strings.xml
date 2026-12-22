@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="settings_title">Liquid Glass Settings</string>
+    <string name="search_hint">Search</string>
+    <string name="widgets_title">Widgets</string>
+    <string name="set_default_launcher">Set as Default Home Launcher</string>
+    <string name="default_launcher_active">Active as Default Launcher</string>
+    <string name="notification_access_desc">Optional: enables live song title &amp; album info in the Music glass widget.</string>
+</resources>
